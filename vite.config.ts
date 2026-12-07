@@ -6,13 +6,13 @@ import {defineConfig} from 'vite';
 import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig({
-  base: '/NEW_REPO_NAME/',
+  base: '/hist07/',
   plugins: [
     react(),
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      scope: '/NEW_REPO_NAME/',
+      scope: '/hist07/',
       manifestFilename: 'manifest.webmanifest',
       includeAssets: [
         'icon.svg',
@@ -22,7 +22,7 @@ export default defineConfig({
         'pwa-maskable-512x512.png',
       ],
       manifest: {
-        id: '/NEW_REPO_NAME/',
+        id: '/hist07/',
         name: 'История России — Умная подготовка к ЕГЭ 2027',
         short_name: 'История ЕГЭ',
         description:
@@ -30,24 +30,24 @@ export default defineConfig({
         theme_color: '#1E3A8A',
         background_color: '#F7F7F5',
         display: 'standalone',
-        start_url: '/NEW_REPO_NAME/',
-        scope: '/NEW_REPO_NAME/',
+        start_url: '/hist07/',
+        scope: '/hist07/',
         lang: 'ru',
         icons: [
           {
-            src: '/NEW_REPO_NAME/pwa-192x192.png',
+            src: '/hist07/pwa-192x192.png',
             sizes: '192x192',
             type: 'image/png',
             purpose: 'any',
           },
           {
-            src: '/NEW_REPO_NAME/pwa-512x512.png',
+            src: '/hist07/pwa-512x512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'any',
           },
           {
-            src: '/NEW_REPO_NAME/pwa-maskable-512x512.png',
+            src: '/hist07/pwa-maskable-512x512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable',
@@ -56,7 +56,7 @@ export default defineConfig({
       },
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,webmanifest}'],
-        navigateFallback: '/NEW_REPO_NAME/index.html',
+        navigateFallback: '/hist07/index.html',
         navigateFallbackDenylist: [/^\/api\//, /^\/NEW_REPO_NAME\/api\//],
         runtimeCaching: [
           {
